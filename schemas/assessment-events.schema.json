@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "assessment_id",
+    "candidate_id",
+    "rubric",
+    "submissions",
+    "proctoring_events"
+  ],
+  "properties": {
+    "assessment_id": {
+      "type": "string"
+    },
+    "candidate_id": {
+      "type": "string"
+    },
+    "rubric": {
+      "type": "object"
+    },
+    "submissions": {
+      "type": "array"
+    },
+    "proctoring_events": {
+      "type": "array"
+    }
+  }
+}
