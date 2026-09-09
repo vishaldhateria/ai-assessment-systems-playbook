@@ -1,0 +1,52 @@
+{
+  "assessment_id": "synthetic-assessment-17",
+  "organization": "Cedar Learning (fictional)",
+  "candidate_id": "candidate-104",
+  "rubric": {
+    "maximum_score": 10,
+    "pass_score": 7,
+    "criteria": [
+      {
+        "id": "reasoning",
+        "max": 4
+      },
+      {
+        "id": "correctness",
+        "max": 4
+      },
+      {
+        "id": "communication",
+        "max": 2
+      }
+    ]
+  },
+  "submissions": [
+    {
+      "criterion": "reasoning",
+      "score": 3,
+      "evidence": "event-01"
+    },
+    {
+      "criterion": "correctness",
+      "score": 3,
+      "evidence": "event-02"
+    },
+    {
+      "criterion": "communication",
+      "score": 1,
+      "evidence": "event-03"
+    }
+  ],
+  "proctoring_events": [
+    {
+      "type": "focus_change",
+      "severity": "low",
+      "timestamp": "2026-01-15T10:05:00Z"
+    },
+    {
+      "type": "multiple_faces_uncertain",
+      "severity": "medium",
+      "timestamp": "2026-01-15T10:08:00Z"
+    }
+  ]
+}
